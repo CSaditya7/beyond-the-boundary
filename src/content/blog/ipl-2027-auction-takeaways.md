@@ -1,5 +1,5 @@
 ---
-title: 'Your Post Title Here'
+title: 'ipl key takeways'
 description: 'One-line summary shown on the cards.'
 pubDate: 'Dec 22 2026'
 ---
