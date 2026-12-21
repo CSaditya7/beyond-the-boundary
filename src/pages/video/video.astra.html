@@ -1,0 +1,65 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE } from '../consts';
+
+// Add the ID from each YouTube link: youtube.com/watch?v=THIS_PART
+const videos = [
+  // { id: 'dQw4w9WgXcQ', title: 'Episode 1: IPL 2027 Auction Reactions' },
+];
+
+const YOUTUBE = 'https://youtube.com/';
+const INSTAGRAM = 'https://instagram.com/';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead title={`Videos | ${SITE_TITLE}`} description="Weekly cricket and IPL discussions with the crew." />
+    <style>
+      .grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-top: 1.5rem; }
+      .video { background: rgb(var(--gray-light)); border-radius: 10px; overflow: hidden; }
+      .video iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; }
+      .video h3 { padding: 0.8rem 1rem; margin: 0; font-size: 1.2rem; color: #fff; }
+      .empty { padding: 2rem; border: 2px dashed var(--accent); border-radius: 12px; text-align: center; margin-top: 1.5rem; }
+      .btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; }
+      .btn { padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; text-transform: uppercase; font-size: 0.9rem; }
+      .btn.primary { background: var(--accent); color: #0a0e14; }
+      .btn.ghost { border: 2px solid var(--accent); color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <Header />
+    <main>
+      <h1>Videos</h1>
+      <p>The crew, one debate per episode.</p>
+
+      {videos.length === 0 ? (
+        <div class="empty">
+          <h2>First episode coming soon</h2>
+          <p>Follow us so you don't miss it.</p>
+          <div class="btns">
+            <a class="btn primary" href={YOUTUBE} target="_blank" rel="noopener">YouTube</a>
+            <a class="btn ghost" href={INSTAGRAM} target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      ) : (
+        <div class="grid">
+          {videos.map((v) => (
+            <div class="video">
+              <iframe
+                src={`https://www.youtube.com/embed/${v.id}`}
+                title={v.title}
+                loading="lazy"
+                allowfullscreen
+              ></iframe>
+              <h3>{v.title}</h3>
+            </div>
+          ))}
+        </div>
+      )}
+    </main>
+    <Footer />
+  </body>
+</html>
