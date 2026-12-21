@@ -100,4 +100,12 @@ MI have the better XI on paper. Whether they have the better *team* depends on B
 
 ## So who's better?
 
-If I had to pick one today: **MI have the
+If I had to pick one today: **MI have the stronger side on paper, CSK have the stronger batting.** Mumbai's bowling is scarier, and Chennai's top order is deeper.
+
+But that's the thing about IPL. Paper doesn't win games, fitness and form do. Both teams finished in the bottom half last year, and neither has fixed everything.
+
+I'll be revisiting these XIs once the squads are final and the first matches are played. Until then, tell me where I got it wrong.
+
+**Who do you think finishes higher, CSK or MI?** Drop your take on our socials or in the comments.
+
+*Squads, prices and predicted XIs are based on post-auction reports from CREX, CrickTracker, Wisden and Outlook India as of December 2026.*
