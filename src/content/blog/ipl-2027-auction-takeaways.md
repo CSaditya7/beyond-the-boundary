@@ -2,6 +2,7 @@
 title: 'CSK vs MI After the Auction: Strategy, Probable XIs and My Honest Verdict'
 description: 'A new era at Chennai, a ₹28 crore gamble at Mumbai. Breaking down what both giants did in Goa and how they might line up in IPL 2027.'
 pubDate: 'Dec 21 2026'
+heroImage: '../../assets/csk-mi.svg'
 ---
 
 Two teams that have won 10 IPL titles between them, and neither could manage a playoff spot last season. Chennai finished eighth, Mumbai finished ninth with just four wins from 14 games.
